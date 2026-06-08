@@ -89,3 +89,4 @@
 - _[Vulcan](https://github.com/nomoixyz/vulcan)_
 
 - _[Arbiter](https://github.com/primitivefinance/arbiter)_
+- _[TWZRD Agent Intel](https://intel.twzrd.xyz)_ - Trust scoring MCP server for AI coding agents on Solana. Verify agent wallet identity before x402 micropayments in automated pipelines. Remote hosted: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
